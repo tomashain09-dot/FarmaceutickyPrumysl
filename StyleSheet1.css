@@ -1,0 +1,199 @@
+﻿/* ================= GENERAL SETTINGS ================= */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+
+/* ================= HEADER ================= */
+
+.header {
+    background-color: #222;
+    color: white;
+
+    padding: 20px 5%;
+
+    /* Places title and navigation next to each other */
+    display: flex;
+
+    /* Pushes title left and navigation right */
+    justify-content: space-between;
+
+    /* Vertically centers both elements */
+    align-items: center;
+
+    /* Allows elements to move onto another line if necessary */
+    flex-wrap: wrap;
+}
+
+.header h1 {
+    margin: 0;
+    font-size: 26px;
+}
+
+/* Navigation menu */
+nav {
+    display: flex;
+    gap: 25px; /* Space between links */
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+/* Mouse hover effect */
+nav a:hover {
+    color: #80cbc4;
+}
+
+
+/* ================= MAIN INTRODUCTION ================= */
+
+.hero {
+
+    /* Places text and image next to each other */
+    display: flex;
+
+    /* Vertically centers text and image */
+    align-items: center;
+
+    /* Space between text and image */
+    gap: 50px;
+
+    /* Space around the entire section */
+    padding: 80px 10%;
+
+    /* Maximum content width */
+    max-width: 1400px;
+    margin: auto;
+}
+
+/* LEFT SIDE - TEXT */
+.hero-text {
+
+    /* Text takes 50% of available space */
+    flex: 1;
+}
+
+.hero-text h2 {
+    font-size: 38px;
+    margin-bottom: 20px;
+}
+
+.hero-text p {
+    font-size: 20px;
+    line-height: 1.6;
+}
+
+
+/* RIGHT SIDE - IMAGE */
+.hero-image {
+
+    /* Image takes 50% of available space */
+    flex: 1;
+}
+
+.hero-image img {
+
+    /* Image fills its container */
+    width: 10%;
+
+    /* Sets image height */
+    height: 220px;
+
+    /* Crops image without stretching it */
+    object-fit: cover;
+
+    /* Rounded corners */
+    border-radius: 12px;
+}
+
+
+/* ================= INTRODUCTION SECTION ================= */
+
+.introduction {
+    background-color: white;
+    padding: 70px 10%;
+}
+
+.introduction h2 {
+    font-size: 30px;
+}
+
+.introduction p {
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+
+/* ================= CONTACT SECTION ================= */
+
+.contact {
+    padding: 60px 10%;
+    text-align: center;
+}
+
+.contact a {
+    color: #287c75;
+    text-decoration: none;
+}
+
+.contact a:hover {
+    text-decoration: underline;
+}
+
+
+/* ================= FOOTER ================= */
+
+footer {
+    background-color: #222;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+
+/* ================= MOBILE SUPPORT ================= */
+
+/* Changes layout on smaller screens */
+@media (max-width: 750px) {
+
+    /* Header becomes vertically arranged */
+    .header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    /* Text and image move underneath each other */
+    .hero {
+        flex-direction: column;
+        padding: 40px 6%;
+    }
+
+    .hero-text,
+    .hero-image {
+        width: 100%;
+    }
+
+    .hero-text h2 {
+        font-size: 30px;
+    }
+
+    .hero-image img {
+        height: auto;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}
