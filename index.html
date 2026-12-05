@@ -1,109 +1,136 @@
-﻿<!DOCTYPE html>
-<html lang="en">
+<!DOCTYPE html>
+<html lang="cs">
 
 <head>
-    <!-- Defines the character encoding so special characters display correctly -->
     <meta charset="UTF-8">
-
-    <!-- Makes the website scale correctly on phones, tablets and computers -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <!-- The title displayed in the browser tab -->
-    <title>Projekt Prumysl</title>
+    <title>Projekt Průmysl</title>
 
-    <!-- Connects this HTML file to our CSS design file -->
+    <!-- Připojení CSS -->
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-    <!-- ================= HEADER ================= -->
-    <!-- The header contains the website name and navigation menu -->
-    <header>
+    <!-- ============== HLAVIČKA ============== -->
+    <header class="header">
 
-        <!-- Main website title -->
-        <h1>PROJEKT PRUMYSL</h1>
+        <!-- Název projektu -->
+        <h1>PROJEKT PRŮMYSL</h1>
 
-        <!-- Navigation links -->
-        <!-- href="#home" takes the visitor to the section with id="home" -->
-        <!-- Navigation menu -->
-<nav>
-    <!-- Links to the homepage -->
-    <a href="index.html">Domů</a>
-
-    <!-- Links to the About page -->
-    <a href="O projektu.html">O projektu</a>
-
-    <!-- Links to the Gallery page -->
-    <a href="Zdroje.html">Zdroje</a>
-
-    <!-- Links to the Contact page -->
-    <a href="KOntankt.html">Kontakt</a>
-</nav>
+        <!-- Navigační menu -->
+        <nav>
+            <a href="index.html">Domů</a>
+            <a href="kontakt.html">Kontakt</a>
+            <a href="zdroje.html">Zdroje</a>
+            <a href="o-projektu.html">O projektu</a>
+        </nav>
 
     </header>
 
 
-    <!-- ================= MAIN CONTENT ================= -->
-    <!-- Everything inside main is the primary content of the website -->
+    <!-- ============== HLAVNÍ OBSAH ============== -->
     <main>
 
-        <!-- ================= HOME SECTION ================= -->
-        <!-- id="home" allows the navigation menu to link to this section -->
-        <section id="home">
+        <!-- Úvodní nadpis -->
+        <section class="welcome">
 
-            <!-- Main heading -->
-            <h2>Dopad léků na životní prostředí</h2>
+            <h2>Přivítání a seznámení projektu</h2>
 
-            <!-- Normal paragraph text -->
-            <p>Jak různé léky škodí životnímu prostředí</p>
-
-        </section>
-
-
-        <!-- ================= ABOUT SECTION ================= -->
-        <section id="about">
-
-            <h2>Základní seznámení</h2>
-
-            <!-- You can write information about yourself or your website here -->
-            <p>nevim zatim</p>
+            <p>
+                Zde bude krátké představení projektu
+                a jeho zaměření.
+            </p>
 
         </section>
 
 
-        <!-- ================= GALLERY SECTION ================= -->
-        <section id="gallery">
+        <!-- ============== SEZNAM LÉKŮ ============== -->
+        <section class="medicines">
 
-            <h2></h2>
+            <!-- První lék -->
+            <a href="lek1.html" class="medicine-card">
 
-            <!-- Displays an image from an internet address -->
-            <!-- Change the URL to use a different image -->
-            <!-- alt describes the image for accessibility -->
-            <img src="https://www.echo24.cz/img/55544d6ee4b00f3c0dad40a8/1180/614/CROP?_sig=t9qxEwpMyvE6Qjf8xXCD9E0lNz_rGngTVqYFHIHWToo" alt="Example image">
+                <h3>Lék 1</h3>
 
-        </section>
+                <!-- Obrázek léku -->
+                <img src="images/lek1.jpg" alt="Lék 1">
+
+                <!-- Krátký popis pod obrázkem -->
+                <p>Krátký popis prvního léku.</p>
+
+            </a>
 
 
-        <!-- ================= CONTACT SECTION ================= -->
-        <section id="contact">
+            <!-- Druhý lék -->
+            <a href="lek2.html" class="medicine-card">
 
-            <h2>Kontakt</h2>
+                <h3>Lék 2</h3>
 
-            <!-- Clicking this link opens the visitor's email application -->
-            <!-- Replace the email address with your own -->
-            <a href="">tomashain09@gmail.com</a>
+                <img src="images/lek2.jpg" alt="Lék 2">
+
+                <p>Krátký popis druhého léku.</p>
+
+            </a>
+
+
+            <!-- Třetí lék -->
+            <a href="lek3.html" class="medicine-card">
+
+                <h3>Lék 3</h3>
+
+                <img src="images/lek3.jpg" alt="Lék 3">
+
+                <p>Krátký popis třetího léku.</p>
+
+            </a>
+
+
+            <!-- Čtvrtý lék -->
+            <a href="lek4.html" class="medicine-card">
+
+                <h3>Lék 4</h3>
+
+                <img src="images/lek4.jpg" alt="Lék 4">
+
+                <p>Krátký popis čtvrtého léku.</p>
+
+            </a>
+
+
+            <!-- Pátý lék -->
+            <a href="lek5.html" class="medicine-card">
+
+                <h3>Lék 5</h3>
+
+                <img src="images/lek5.jpg" alt="Lék 5">
+
+                <p>Krátký popis pátého léku.</p>
+
+            </a>
+
+
+            <!-- Šestý lék -->
+            <a href="lek6.html" class="medicine-card">
+
+                <h3>Lék 6</h3>
+
+                <img src="images/lek6.jpg" alt="Lék 6">
+
+                <p>Krátký popis šestého léku.</p>
+
+            </a>
 
         </section>
 
     </main>
 
 
-    <!-- ================= FOOTER ================= -->
-    <!-- The footer is displayed at the bottom of the website -->
+    <!-- ============== PATIČKA ============== -->
     <footer>
 
-        <p>Projekt Prumysl - 2026</p>
+        <p>Projekt Průmysl - 2026</p>
 
     </footer>
 
