@@ -1,4 +1,7 @@
-/* ============== ZÁKLADNÍ NASTAVENÍ ============== */
+
+/* ==========================================
+   GENERAL SETTINGS
+========================================== */
 
 * {
     box-sizing: border-box;
@@ -12,7 +15,9 @@ body {
 }
 
 
-/* ============== HLAVIČKA ============== */
+/* ==========================================
+   HEADER - WEBSITE TITLE AND NAVIGATION
+========================================== */
 
 .header {
     background-color: #222;
@@ -21,13 +26,13 @@ body {
     text-align: center;
 }
 
-/* Název projektu */
+/* Website title */
 .header h1 {
     margin: 10px 0 25px 0;
     font-size: 32px;
 }
 
-/* Navigační menu */
+/* Navigation menu */
 nav {
     display: flex;
     justify-content: space-around;
@@ -36,7 +41,7 @@ nav {
     gap: 15px;
 }
 
-/* Odkazy v menu */
+/* Navigation links */
 nav a {
     color: white;
     text-decoration: none;
@@ -44,13 +49,15 @@ nav a {
     font-weight: bold;
 }
 
-/* Efekt při najetí myší */
+/* Navigation hover effect */
 nav a:hover {
     color: #80cbc4;
 }
 
 
-/* ============== ÚVOD ============== */
+/* ==========================================
+   HOMEPAGE - INTRODUCTION
+========================================== */
 
 .welcome {
     padding: 50px 5% 25px 5%;
@@ -65,68 +72,69 @@ nav a:hover {
 }
 
 
-/* ============== KARTY LÉKŮ ============== */
+/* ==========================================
+   HOMEPAGE - MEDICINE CARDS
+========================================== */
 
 .medicines {
 
-    /* Rozdělení do tří sloupců */
+    /* Creates three columns */
     display: grid;
 
     grid-template-columns: repeat(3, 1fr);
 
-    /* Mezery mezi kartami */
+    /* Space between medicine cards */
     gap: 35px;
 
-    /* Odsazení od okrajů stránky */
+    /* Space around the cards */
     padding: 30px 8% 60px 8%;
 }
 
-/* Jednotlivá karta léku */
+/* Individual medicine card */
 .medicine-card {
 
-    /* Vzhled karty */
     background-color: white;
+
     padding: 15px;
 
     border-radius: 10px;
 
-    /* Odstranění podtržení odkazu */
+    /* Removes link underline */
     text-decoration: none;
+
     color: #222;
 
-    /* Zarovnání obsahu */
     text-align: center;
 
-    /* Plynulý efekt při najetí myší */
+    /* Smooth hover animation */
     transition: transform 0.2s, box-shadow 0.2s;
 }
 
-/* Nadpis léku */
+/* Medicine name */
 .medicine-card h3 {
     font-size: 20px;
     margin-top: 5px;
 }
 
-/* Obrázek léku */
+/* Medicine image */
 .medicine-card img {
     width: 100%;
 
-    /* Stejná výška všech obrázků */
     height: 190px;
 
-    /* Zachování proporcí při oříznutí */
+    /* Crops image without stretching */
     object-fit: cover;
 
     border-radius: 7px;
 }
 
-/* Text pod obrázkem */
+/* Short medicine description */
 .medicine-card p {
     font-size: 15px;
     line-height: 1.5;
 }
 
-/* Efekt po najetí myší */
+/* Hover effect */
 .medicine-card:hover {
     transform: translateY(-5px);
 
@@ -134,32 +142,202 @@ nav a:hover {
 }
 
 
-/* ============== PATIČKA ============== */
+/* ==========================================
+   INDIVIDUAL MEDICINE PAGES
+========================================== */
+
+/* Main content of medicine page */
+.medicine-detail {
+
+    /* Maximum content width */
+    max-width: 1100px;
+
+    /* Centers the content */
+    margin: 0 auto;
+
+    /* Space around content */
+    padding: 40px 30px 60px 30px;
+}
+
+
+/* Medicine title */
+.medicine-title {
+
+    text-align: center;
+
+    font-size: 36px;
+
+    margin: 20px 0 35px 0;
+}
+
+
+/* Image container */
+.medicine-detail-image {
+
+    /* Centers the image */
+    display: flex;
+    justify-content: center;
+
+    margin-bottom: 45px;
+}
+
+
+/* Actual medicine image */
+.medicine-detail-image img {
+
+    width: 100%;
+
+    max-width: 500px;
+
+    height: 300px;
+
+    /* Keeps image proportions */
+    object-fit: contain;
+}
+
+
+/* Medicine description section */
+.medicine-description {
+
+    max-width: 850px;
+
+    margin: 0 auto;
+
+    line-height: 1.8;
+}
+
+
+/* Medicine description headings */
+.medicine-description h3 {
+
+    font-size: 24px;
+
+    margin-top: 35px;
+    margin-bottom: 10px;
+}
+
+
+/* Medicine description paragraphs */
+.medicine-description p {
+
+    font-size: 17px;
+
+    line-height: 1.8;
+
+    margin-bottom: 25px;
+}
+
+
+/* Back to homepage button */
+.back-button {
+
+    text-align: center;
+
+    margin-top: 50px;
+}
+
+
+/* Back button appearance */
+.back-button a {
+
+    display: inline-block;
+
+    background-color: #222;
+
+    color: white;
+
+    text-decoration: none;
+
+    padding: 14px 25px;
+
+    border-radius: 7px;
+
+    transition: background-color 0.2s;
+}
+
+
+/* Back button hover effect */
+.back-button a:hover {
+
+    background-color: #287c75;
+}
+
+
+/* ==========================================
+   FOOTER
+========================================== */
 
 footer {
+
     background-color: #222;
+
     color: white;
+
     text-align: center;
+
     padding: 25px;
 }
 
 
-/* ============== MOBILNÍ ZAŘÍZENÍ ============== */
+/* ==========================================
+   RESPONSIVE DESIGN - TABLETS
+========================================== */
 
 @media (max-width: 800px) {
 
-    /* Na menších obrazovkách budou dva sloupce */
+    /* Two columns instead of three */
     .medicines {
         grid-template-columns: repeat(2, 1fr);
     }
 
 }
 
-@media (max-width: 500px) {
 
-    /* Na telefonech bude jeden sloupec */
+/* ==========================================
+   RESPONSIVE DESIGN - MOBILE PHONES
+========================================== */
+
+@media (max-width: 600px) {
+
+    /* Header adjustments */
+    .header {
+        padding: 20px 10px;
+    }
+
+    /* Navigation adjustments */
+    nav {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    nav a {
+        font-size: 16px;
+    }
+
+    /* Medicine cards become one column */
     .medicines {
         grid-template-columns: 1fr;
+    }
+
+    /* Individual medicine pages */
+    .medicine-detail {
+        padding: 25px 18px;
+    }
+
+    .medicine-title {
+        font-size: 28px;
+    }
+
+    .medicine-detail-image img {
+        height: 220px;
+    }
+
+    .medicine-description h3 {
+        font-size: 21px;
+    }
+
+    .medicine-description p {
+        font-size: 16px;
     }
 
 }
