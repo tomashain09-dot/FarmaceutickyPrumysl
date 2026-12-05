@@ -1,4 +1,4 @@
-﻿/* ================= GENERAL SETTINGS ================= */
+/* ============== ZÁKLADNÍ NASTAVENÍ ============== */
 
 * {
     box-sizing: border-box;
@@ -8,151 +8,133 @@ body {
     margin: 0;
     font-family: Arial, sans-serif;
     background-color: #f4f4f4;
-    color: #333;
+    color: #222;
 }
 
 
-/* ================= HEADER ================= */
+/* ============== HLAVIČKA ============== */
 
 .header {
     background-color: #222;
     color: white;
-
     padding: 20px 5%;
-
-    /* Places title and navigation next to each other */
-    display: flex;
-
-    /* Pushes title left and navigation right */
-    justify-content: space-between;
-
-    /* Vertically centers both elements */
-    align-items: center;
-
-    /* Allows elements to move onto another line if necessary */
-    flex-wrap: wrap;
+    text-align: center;
 }
 
+/* Název projektu */
 .header h1 {
-    margin: 0;
-    font-size: 26px;
+    margin: 10px 0 25px 0;
+    font-size: 32px;
 }
 
-/* Navigation menu */
+/* Navigační menu */
 nav {
     display: flex;
-    gap: 25px; /* Space between links */
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
 }
 
+/* Odkazy v menu */
 nav a {
     color: white;
     text-decoration: none;
-    font-size: 16px;
+    font-size: 18px;
+    font-weight: bold;
 }
 
-/* Mouse hover effect */
+/* Efekt při najetí myší */
 nav a:hover {
     color: #80cbc4;
 }
 
 
-/* ================= MAIN INTRODUCTION ================= */
+/* ============== ÚVOD ============== */
 
-.hero {
-
-    /* Places text and image next to each other */
-    display: flex;
-
-    /* Vertically centers text and image */
-    align-items: center;
-
-    /* Space between text and image */
-    gap: 50px;
-
-    /* Space around the entire section */
-    padding: 80px 10%;
-
-    /* Maximum content width */
-    max-width: 1400px;
-    margin: auto;
+.welcome {
+    padding: 50px 5% 25px 5%;
 }
 
-/* LEFT SIDE - TEXT */
-.hero-text {
-
-    /* Text takes 50% of available space */
-    flex: 1;
+.welcome h2 {
+    font-size: 26px;
 }
 
-.hero-text h2 {
-    font-size: 38px;
-    margin-bottom: 20px;
+.welcome p {
+    font-size: 17px;
 }
 
-.hero-text p {
+
+/* ============== KARTY LÉKŮ ============== */
+
+.medicines {
+
+    /* Rozdělení do tří sloupců */
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    /* Mezery mezi kartami */
+    gap: 35px;
+
+    /* Odsazení od okrajů stránky */
+    padding: 30px 8% 60px 8%;
+}
+
+/* Jednotlivá karta léku */
+.medicine-card {
+
+    /* Vzhled karty */
+    background-color: white;
+    padding: 15px;
+
+    border-radius: 10px;
+
+    /* Odstranění podtržení odkazu */
+    text-decoration: none;
+    color: #222;
+
+    /* Zarovnání obsahu */
+    text-align: center;
+
+    /* Plynulý efekt při najetí myší */
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+/* Nadpis léku */
+.medicine-card h3 {
     font-size: 20px;
-    line-height: 1.6;
+    margin-top: 5px;
 }
 
+/* Obrázek léku */
+.medicine-card img {
+    width: 100%;
 
-/* RIGHT SIDE - IMAGE */
-.hero-image {
+    /* Stejná výška všech obrázků */
+    height: 190px;
 
-    /* Image takes 50% of available space */
-    flex: 1;
-}
-
-.hero-image img {
-
-    /* Image fills its container */
-    width: 10%;
-
-    /* Sets image height */
-    height: 220px;
-
-    /* Crops image without stretching it */
+    /* Zachování proporcí při oříznutí */
     object-fit: cover;
 
-    /* Rounded corners */
-    border-radius: 12px;
+    border-radius: 7px;
+}
+
+/* Text pod obrázkem */
+.medicine-card p {
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+/* Efekt po najetí myší */
+.medicine-card:hover {
+    transform: translateY(-5px);
+
+    box-shadow: 0 5px 15px rgba(0,0,0,0.15);
 }
 
 
-/* ================= INTRODUCTION SECTION ================= */
-
-.introduction {
-    background-color: white;
-    padding: 70px 10%;
-}
-
-.introduction h2 {
-    font-size: 30px;
-}
-
-.introduction p {
-    font-size: 18px;
-    line-height: 1.7;
-}
-
-
-/* ================= CONTACT SECTION ================= */
-
-.contact {
-    padding: 60px 10%;
-    text-align: center;
-}
-
-.contact a {
-    color: #287c75;
-    text-decoration: none;
-}
-
-.contact a:hover {
-    text-decoration: underline;
-}
-
-
-/* ================= FOOTER ================= */
+/* ============== PATIČKA ============== */
 
 footer {
     background-color: #222;
@@ -162,38 +144,22 @@ footer {
 }
 
 
-/* ================= MOBILE SUPPORT ================= */
+/* ============== MOBILNÍ ZAŘÍZENÍ ============== */
 
-/* Changes layout on smaller screens */
-@media (max-width: 750px) {
+@media (max-width: 800px) {
 
-    /* Header becomes vertically arranged */
-    .header {
-        flex-direction: column;
-        gap: 20px;
+    /* Na menších obrazovkách budou dva sloupce */
+    .medicines {
+        grid-template-columns: repeat(2, 1fr);
     }
 
-    /* Text and image move underneath each other */
-    .hero {
-        flex-direction: column;
-        padding: 40px 6%;
+}
+
+@media (max-width: 500px) {
+
+    /* Na telefonech bude jeden sloupec */
+    .medicines {
+        grid-template-columns: 1fr;
     }
 
-    .hero-text,
-    .hero-image {
-        width: 100%;
-    }
-
-    .hero-text h2 {
-        font-size: 30px;
-    }
-
-    .hero-image img {
-        height: auto;
-    }
-
-    nav {
-        flex-wrap: wrap;
-        justify-content: center;
-    }
 }
